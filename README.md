@@ -22,9 +22,29 @@ All files are optimized: pixelated edges are smoothed, internal holes are remove
 | **[13 american colonies.geojson]** | [Brief description of the borders and cut lines for future updates] | 💾 [)|
 | **[Japanese occupation on 1945.geojson]** | [Brief description of the borders and cut lines for future updates] | 💾 [)|
 | **[Lake Mega-Chad.geojson]** | [Brief description of the borders and cut lines for future updates] | 💾 [)|
+| **[Cherkessia.geojson]** | [Brief description of the borders and cut lines for future updates] | 💾 [)|
+| **[Russian empire 1900.geojson]** | [Brief description of the borders and cut lines for future updates] | 💾 [)|
+| **[Bakinskaya Guberniya.geojson]** | [Brief description of the borders and cut lines for future updates] | 💾 [)|
 | **[]** | [Brief description of the borders and cut lines for future updates] | 💾 [)|
 | **[]** | [Brief description of the borders and cut lines for future updates] | 💾 [)|
 | **[]** | [Brief description of the borders and cut lines for future updates] | 💾 [)|
+| **[]** | [Brief description of the borders and cut lines for future updates] | 💾 [)|
+| **[]** | [Brief description of the borders and cut lines for future updates] | 💾 [)|
+| **[]** | [Brief description of the borders and cut lines for future updates] | 💾 [)|
+| **[]** | [Brief description of the borders and cut lines for future updates] | 💾 [)|
+| **[]** | [Brief description of the borders and cut lines for future updates] | 💾 [)|
+| **[]** | [Brief description of the borders and cut lines for future updates] | 💾 [)|
+| **[]** | [Brief description of the borders and cut lines for future updates] | 💾 [)|
+| **[]** | [Brief description of the borders and cut lines for future updates] | 💾 [)|
+| **[]** | [Brief description of the borders and cut lines for future updates] | 💾 [)|
+| **[]** | [Brief description of the borders and cut lines for future updates] | 💾 [)|
+| **[]** | [Brief description of the borders and cut lines for future updates] | 💾 [)|
+| **[]** | [Brief description of the borders and cut lines for future updates] | 💾 [)|
+| **[]** | [Brief description of the borders and cut lines for future updates] | 💾 [)|
+| **[]** | [Brief description of the borders and cut lines for future updates] | 💾 [)|
+| **[]** | [Brief description of the borders and cut lines for future updates] | 💾 [)|
+| **[]** | [Brief description of the borders and cut lines for future updates] | 💾 [)|
+
 
 
 ---
