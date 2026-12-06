@@ -19,33 +19,16 @@ All files are optimized: pixelated edges are smoothed, internal holes are remove
 | Historical Map Name | De-Jure Boundaries Description | Direct File Link |
 | :--- | :--- | :--- |
 | **Far Eastern Republic (1922)** | Autumn 1922 borders based on the 1921 Constitution. Aligned with the Selenga River (Baikal), the Stanovoy Range (Yakutia border), and splits Sakhalin exactly at the 50th parallel. | 💾 [Download File](https://raw.githubusercontent.com/SIMONKONDR/historical-maps-geojson/refs/heads/main/maps/far-eastern-republic-1920-1922.geojson) |
-| **[13 american colonies.geojson]** | [Brief description of the borders and cut lines for future updates] | 💾 [)|
-| **[Japanese occupation on 1945.geojson]** | [Brief description of the borders and cut lines for future updates] | 💾 [)|
-| **[Lake Mega-Chad.geojson]** | [Brief description of the borders and cut lines for future updates] | 💾 [)|
-| **[Cherkessia.geojson]** | [Brief description of the borders and cut lines for future updates] | 💾 [)|
-| **[Russian empire 1900.geojson]** | [Brief description of the borders and cut lines for future updates] | 💾 [)|
-| **[Bakinskaya Guberniya.geojson]** | [Brief description of the borders and cut lines for future updates] | 💾 [)|
-| **[1942 GERMAN REICH OCCUPATION]** | [Brief description of the borders and cut lines for future updates] | 💾 [)|
-| **[1942 USSR]** | [Brief description of the borders and cut lines for future updates] | 💾 [)|
-| **[]** | [Brief description of the borders and cut lines for future updates] | 💾 [)|
-| **[]** | [Brief description of the borders and cut lines for future updates] | 💾 [)|
-| **[]** | [Brief description of the borders and cut lines for future updates] | 💾 [)|
-| **[]** | [Brief description of the borders and cut lines for future updates] | 💾 [)|
-| **[]** | [Brief description of the borders and cut lines for future updates] | 💾 [)|
-| **[]** | [Brief description of the borders and cut lines for future updates] | 💾 [)|
-| **[]** | [Brief description of the borders and cut lines for future updates] | 💾 [)|
-| **[]** | [Brief description of the borders and cut lines for future updates] | 💾 [)|
-| **[]** | [Brief description of the borders and cut lines for future updates] | 💾 [)|
-| **[]** | [Brief description of the borders and cut lines for future updates] | 💾 [)|
-| **[]** | [Brief description of the borders and cut lines for future updates] | 💾 [)|
-| **[]** | [Brief description of the borders and cut lines for future updates] | 💾 [)|
-| **[]** | [Brief description of the borders and cut lines for future updates] | 💾 [)|
-| **[]** | [Brief description of the borders and cut lines for future updates] | 💾 [)|
-| **[]** | [Brief description of the borders and cut lines for future updates] | 💾 [)|
-| **[]** | [Brief description of the borders and cut lines for future updates] | 💾 [)|
-| **[]** | [Brief description of the borders and cut lines for future updates] | 💾 [)|
-
-
+| **[13 american colonies.geojson]** | [Brief description of the borders and cut lines for future updates] | 💾 [Download File] (https://raw.githubusercontent.com/SIMONKONDR/historical-maps-geojson/refs/heads/main/maps/13%20american%20colonies.geojson) |
+| **[Japanese occupation on 1945.geojson]** | [Brief description of the borders and cut lines for future updates] | 💾 [Download File] () |
+| **[Lake Mega-Chad.geojson]** | [Brief description of the borders and cut lines for future updates] | 💾 [Download File] () |
+| **[Cherkessia.geojson]** | [Brief description of the borders and cut lines for future updates] | 💾 [Download File] () |
+| **[Russian empire 1900.geojson]** | [Brief description of the borders and cut lines for future updates] | 💾 [Download File] () |
+| **[Bakinskaya Guberniya.geojson]** | [Brief description of the borders and cut lines for future updates] | 💾 [Download File] () |
+| **[1942 GERMAN REICH OCCUPATION]** | [Brief description of the borders and cut lines for future updates] | 💾 [Download File] () |
+| **[1942 USSR]** | [Brief description of the borders and cut lines for future updates] | 💾 [Download File] () |
+| **[]** | [Brief description of the borders and cut lines for future updates] | 💾 [Download File] () |
+| **[]** | [Brief description of the borders and cut lines for future updates] | 💾 💾 [Download File] () |
 
 ---
 
