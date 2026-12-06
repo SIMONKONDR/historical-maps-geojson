@@ -26,7 +26,7 @@ All files are optimized: pixelated edges are smoothed, internal holes are remove
 | **[Russian empire 1900.geojson]** | [Brief description of the borders and cut lines for future updates] | 💾 [)|
 | **[Bakinskaya Guberniya.geojson]** | [Brief description of the borders and cut lines for future updates] | 💾 [)|
 | **[1942 GERMAN REICH OCCUPATION]** | [Brief description of the borders and cut lines for future updates] | 💾 [)|
-| **[]** | [Brief description of the borders and cut lines for future updates] | 💾 [)|
+| **[1942 USSR]** | [Brief description of the borders and cut lines for future updates] | 💾 [)|
 | **[]** | [Brief description of the borders and cut lines for future updates] | 💾 [)|
 | **[]** | [Brief description of the borders and cut lines for future updates] | 💾 [)|
 | **[]** | [Brief description of the borders and cut lines for future updates] | 💾 [)|
