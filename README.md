@@ -21,12 +21,12 @@ All files are optimized: pixelated edges are smoothed, internal holes are remove
 | **Far Eastern Republic (1922)** | Autumn 1922 borders based on the 1921 Constitution. Aligned with the Selenga River (Baikal), the Stanovoy Range (Yakutia border), and splits Sakhalin exactly at the 50th parallel. | 💾 [Download File](https://raw.githubusercontent.com/SIMONKONDR/historical-maps-geojson/refs/heads/main/maps/far-eastern-republic-1920-1922.geojson) |
 | **[13 american colonies.geojson]** | [Brief description of the borders and cut lines for future updates] | 💾 [Download File](https://raw.githubusercontent.com/SIMONKONDR/historical-maps-geojson/refs/heads/main/maps/far-eastern-republic-1920-1922.geojson) |
 | **[Japanese occupation on 1945.geojson]** | [Brief description of the borders and cut lines for future updates] | 💾 [Download File](https://github.com/SIMONKONDR/historical-maps-geojson/blob/main/maps/Japanese%20occupation%20on%201945.geojson) |
-| **[Lake Mega-Chad.geojson]** | [Brief description of the borders and cut lines for future updates] | 💾 [Download File]() |
-| **[Cherkessia.geojson]** | [Brief description of the borders and cut lines for future updates] | 💾 [Download File]() |
-| **[Russian empire 1900.geojson]** | [Brief description of the borders and cut lines for future updates] | 💾 [Download File]() |
-| **[Bakinskaya Guberniya.geojson]** | [Brief description of the borders and cut lines for future updates] | 💾 [Download File]() |
-| **[1942 GERMAN REICH OCCUPATION]** | [Brief description of the borders and cut lines for future updates] | 💾 [Download File]() |
-| **[1942 USSR]** | [Brief description of the borders and cut lines for future updates] | 💾 [Download File]() |
+| **[Lake Mega-Chad.geojson]** | [Brief description of the borders and cut lines for future updates] | 💾 [Download File](https://raw.githubusercontent.com/SIMONKONDR/historical-maps-geojson/refs/heads/main/maps/Lake%20Mega-Chad.geojson) |
+| **[Cherkessia.geojson]** | [Brief description of the borders and cut lines for future updates] | 💾 [Download File](https://raw.githubusercontent.com/SIMONKONDR/historical-maps-geojson/refs/heads/main/maps/Cherkessia.geojson) |
+| **[Russian empire 1900.geojson]** | [Brief description of the borders and cut lines for future updates] | 💾 [Download File](https://raw.githubusercontent.com/SIMONKONDR/historical-maps-geojson/refs/heads/main/maps/Russian%20empire%201900.geojson) |
+| **[Bakinskaya Guberniya.geojson]** | [Brief description of the borders and cut lines for future updates] | 💾 [Download File](https://raw.githubusercontent.com/SIMONKONDR/historical-maps-geojson/refs/heads/main/maps/Bakinskaya%20Guberniya.geojson) |
+| **[1942 GERMAN REICH OCCUPATION]** | [Brief description of the borders and cut lines for future updates] | 💾 [Download File](https://raw.githubusercontent.com/SIMONKONDR/historical-maps-geojson/refs/heads/main/maps/1942%20GERMAN%20REICH%20OCCUPATION.geojson) |
+| **[1942 USSR]** | [Brief description of the borders and cut lines for future updates] | 💾 [Download File](https://raw.githubusercontent.com/SIMONKONDR/historical-maps-geojson/refs/heads/main/maps/1942%20USSR.geojson) |
 | **[]** | [Brief description of the borders and cut lines for future updates] | 💾 [Download File]() |
 | **[]** | [Brief description of the borders and cut lines for future updates] | 💾 [Download File]() |
 
